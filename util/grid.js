@@ -75,6 +75,10 @@ export class Node {
     equals( other ){
         this.value === other.value && this.loc.equals(other.loc);
     }
+
+    toString(){
+        return `{${this.value}(${this.loc.r},${this.loc.c})}`
+    }
 }
 
 export class Grid {

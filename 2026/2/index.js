@@ -28,11 +28,9 @@ function part2( data ){
     let program = data[0];
     let location = 'r';
     let distance = 0;
-    let codes  = { r: 0, o: 0, y: 0, g: 0, b: 0, v: 0 }
-    let codeCount = 0;
+    let codes  = { r: 0, o: 0, y: 0, g: 0, b: 0, v: 0 };
     for( let wp of program){
         codes[wp] += 1;
-        codeCount ++;
     }
     for( let wp of rev ){
         if( codes[wp] != 0){
@@ -47,5 +45,5 @@ function part2( data ){
 execute([part1, part2], inputs);
 //[0.02ms]	Part1	Example: 37 
 //[0.08ms]	Part1	Input: 3527 
-//[0.08ms]	Part2	Example: 55 
-//[0.13ms]	Part2	Input: 5851 
+//[0.07ms]	Part2	Example: 55 
+//[0.09ms]	Part2	Input: 5851 
